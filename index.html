@@ -481,6 +481,13 @@
             z-index: 3;
             padding: 2rem;
         }
+        .hero-glass-card {
+            background: rgba(255, 255, 255, 0.18);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.18);
+        }
 
         /* Services Grid */
         .service-card {
@@ -1326,8 +1333,8 @@
         </video>
         <div class="hero-overlay"></div>
         <div class="hero-content max-w-4xl mx-auto px-4 text-center">
-            <div class="glass-panel-dark p-8 md:p-12 rounded-3xl border border-white/20 shadow-2xl backdrop-blur-xl inline-block">
-                <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight leading-tight text-white text-center">
+            <div class="hero-glass-card p-8 md:p-12 rounded-3xl inline-block">
+                <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight leading-tight text-white text-center drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)]">
                     A compassionate and caring service in your time of need.
                 </h1>
                 <div class="w-24 h-1 accent-bg mx-auto mb-6 text-center rounded-full"></div>
