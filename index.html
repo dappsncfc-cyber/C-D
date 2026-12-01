@@ -828,6 +828,26 @@
             if (inner) inner.scrollTop = 0;
         }
 
+        // Modal Controls for Glassmorphic Cost Guide & CMA Pricing Pop-up
+        function openCostGuideModal() {
+            const modal = document.getElementById('cost-guide-modal');
+            if (modal) {
+                resetModalScroll(modal);
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeCostGuideModal() {
+            const modal = document.getElementById('cost-guide-modal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }
+        }
+
         // Modal Controls for Downloads & Forms Pop-up
         function openDownloadsModal() {
             const modal = document.getElementById('downloads-modal');
@@ -1240,6 +1260,7 @@
                 closeHelpModal();
                 closeContactModal();
                 closeDownloadsModal();
+                closeCostGuideModal();
             }
         });
     </script>
@@ -1281,6 +1302,9 @@
                         </div>
                     </div>
 
+                    <!-- Cost Guide Link (Opens Glassmorphic Pop-up Tile) -->
+                    <button type="button" onclick="openCostGuideModal()" class="hover:text-purple-700 transition-colors py-2 focus:outline-none">Cost Guide</button>
+
                     <button type="button" onclick="openNoticesModal()" class="hover:text-purple-700 transition-colors py-2 focus:outline-none">Funeral Notices & Donations</button>
 
                     <!-- Team Button opens Glassmorphic Pop-up Modal -->
@@ -1314,6 +1338,7 @@
                         <button type="button" onclick="openDownloadsModal(); document.getElementById('mobile-menu').classList.add('hidden');" class="w-full text-left py-1.5 hover:text-purple-700 font-medium">Downloads & Forms</button>
                     </div>
                 </div>
+                <button type="button" onclick="openCostGuideModal(); document.getElementById('mobile-menu').classList.add('hidden');" class="w-full text-left px-3 py-2 rounded-xl hover:bg-purple-100/50 hover:text-purple-700 font-medium">Cost Guide</button>
                 <button type="button" onclick="openNoticesModal(); document.getElementById('mobile-menu').classList.add('hidden');" class="w-full text-left px-3 py-2 rounded-xl hover:bg-purple-100/50 hover:text-purple-700 font-medium">Funeral Notices & Donations</button>
                 <button type="button" onclick="openTeamModal(); document.getElementById('mobile-menu').classList.add('hidden');" class="w-full text-left px-3 py-2 rounded-xl hover:bg-purple-100/50 hover:text-purple-700 font-medium">The Team</button>
                 <button type="button" onclick="openHelpModal(); document.getElementById('mobile-menu').classList.add('hidden');" class="w-full text-left px-3 py-2 rounded-xl hover:bg-purple-100/50 hover:text-purple-700 font-medium">Help & Support</button>
@@ -1341,6 +1366,9 @@
                     </button>
                     <button type="button" onclick="openPlansModal()" class="px-6 py-3.5 glass-pill text-white font-bold rounded-full hover:bg-white/20 transition-all border border-white/40 shadow-lg flex items-center gap-2 cursor-pointer">
                         <i class="fas fa-file-contract"></i> Funeral Plans
+                    </button>
+                    <button type="button" onclick="openCostGuideModal()" class="px-6 py-3.5 glass-pill text-white font-bold rounded-full hover:bg-white/20 transition-all border border-white/40 shadow-lg flex items-center gap-2 cursor-pointer">
+                        <i class="fas fa-file-invoice-pound"></i> Cost Guide &amp; CMA Prices
                     </button>
                 </div>
             </div>
@@ -1537,6 +1565,7 @@
                 <div>
                     <h4 class="font-bold text-lg mb-6 uppercase tracking-widest text-white">Information</h4>
                     <ul class="space-y-4 text-slate-300 text-sm">
+                        <li><button type="button" onclick="openCostGuideModal()" class="hover:text-white transition-colors underline text-left">Cost Guide &amp; CMA Prices</button></li>
                         <li><button type="button" onclick="openDownloadsModal()" class="hover:text-white transition-colors underline text-left">Downloads & Forms</button></li>
                         <li><button type="button" onclick="openContactModal()" class="hover:text-white transition-colors text-left">Privacy Policy</button></li>
                         <li class="pt-4 border-t border-slate-800">
@@ -1571,6 +1600,189 @@
         </div>
     </footer>
 
+
+    <!-- Glassmorphic Pop-Up Modal: Cost Guide & CMA Pricing -->
+    <div id="cost-guide-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closeCostGuideModal()">
+        <div class="glass-modal relative w-full max-w-6xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
+
+            <!-- Close Button -->
+            <button type="button" onclick="closeCostGuideModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
+                <i class="fas fa-times text-lg"></i>
+            </button>
+
+            <!-- Header Section -->
+            <div class="max-w-4xl mx-auto text-center pt-2 mb-12">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-purple-100/80 accent-text text-xs font-bold uppercase tracking-widest mb-3">Fair &amp; Transparent Pricing</span>
+                <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-4">Cost Guide</h1>
+                <div class="w-24 h-1 accent-bg mx-auto mb-6 rounded-full"></div>
+                <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto italic serif leading-relaxed">
+                    "Funeral costs are divided into two clear parts: our professional funeral director's fees and essential third-party disbursements paid on your behalf."
+                </p>
+            </div>
+
+            <!-- Two-Part Fee Breakdown -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12 text-left">
+
+                <!-- Part 1: Our Fees -->
+                <div class="glass-panel p-6 sm:p-8 rounded-3xl border border-white/80 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-purple-100 flex items-center justify-center accent-text flex-shrink-0">
+                                <i class="fas fa-hand-holding-heart text-xl"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider accent-text">Part One</span>
+                                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Our Fees Include</h2>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Our professional charges cover the care of your loved one and the complete arrangement and direction of the funeral service:
+                        </p>
+                        <ul class="space-y-3 text-slate-700 text-sm">
+                            <li class="flex gap-3"><i class="fas fa-check accent-text mt-1"></i> <span>Professional services including all necessary documentation and paperwork</span></li>
+                            <li class="flex gap-3"><i class="fas fa-check accent-text mt-1"></i> <span>Conveyance of your loved one from the place of death into our care (24/7)</span></li>
+                            <li class="flex gap-3"><i class="fas fa-check accent-text mt-1"></i> <span>Care, preparation, and use of our private Chapel of Rest at West Street</span></li>
+                            <li class="flex gap-3"><i class="fas fa-check accent-text mt-1"></i> <span>Attendance of the Funeral Director and professional bearers on the day</span></li>
+                            <li class="flex gap-3"><i class="fas fa-check accent-text mt-1"></i> <span>Provision of our traditional hearse and mourning limousines (where required)</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Part 2: Disbursements -->
+                <div class="glass-panel p-6 sm:p-8 rounded-3xl border border-white/80 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-purple-100 flex items-center justify-center accent-text flex-shrink-0">
+                                <i class="fas fa-file-invoice-pound text-xl"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider accent-text">Part Two</span>
+                                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Disbursements</h2>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Disbursements are unavoidable third-party expenses paid by us on your behalf to external organisations, which often include:
+                        </p>
+                        <ul class="space-y-3 text-slate-700 text-sm">
+                            <li class="flex gap-3"><i class="fas fa-check accent-text mt-1"></i> <span>Crematorium fees (e.g. Cromer, St Faiths, Mintlyn, or Earlham)</span></li>
+                            <li class="flex gap-3"><i class="fas fa-check accent-text mt-1"></i> <span>Cemetery, churchyard, and grave preparation / digging fees</span></li>
+                            <li class="flex gap-3"><i class="fas fa-check accent-text mt-1"></i> <span>Church, minister, humanist, or civil celebrant fees</span></li>
+                            <li class="flex gap-3"><i class="fas fa-check accent-text mt-1"></i> <span>Organist or verger fees (where applicable)</span></li>
+                            <li class="flex gap-3"><i class="fas fa-check accent-text mt-1"></i> <span>Optional extras such as newspaper notices, floral tributes, or order of service printing</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CMA Standardised Pricing Explanation -->
+            <div class="glass-panel p-6 sm:p-8 rounded-3xl border-l-4 accent-border mb-12 text-left shadow-sm">
+                <h3 class="text-2xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                    <i class="fas fa-balance-scale accent-text"></i> Comparing Costs &amp; CMA Standardised Pricing
+                </h3>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-3">
+                    In accordance with the Competition and Markets Authority (CMA) Funerals Market Investigation Order, all UK funeral directors provide a <strong>Standardised Price List</strong> in a uniform format so families can compare costs clearly and transparently across providers.
+                </p>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    You can download our full 2026 CMA Standardised Price List, Additional Options Price List, Disclosure of Interests, and Terms of Business directly below, or explore our tailored <button type="button" onclick="closeCostGuideModal(); openPackagesModal();" class="accent-text font-semibold underline hover:text-purple-800 cursor-pointer">Funeral Packages &amp; Costs</button>.
+                </p>
+            </div>
+
+            <!-- Direct File Download Tiles -->
+            <div class="mb-10 text-left">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-2">Download Price Lists &amp; Documents</h2>
+                    <p class="text-slate-500 text-sm">Select any document below to download a PDF copy directly to your device.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+                    <!-- Download 1: CMA Standardised Price List -->
+                    <a href="Standardised Price list Cromer 2026 new logo.pdf" download target="_blank" class="glass-card p-6 rounded-2xl flex flex-col justify-between border border-white/80 group no-underline">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-purple-100 group-hover:bg-purple-600 group-hover:text-white transition-colors flex items-center justify-center accent-text mb-4">
+                                <i class="fas fa-file-pdf text-xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider accent-text block mb-1">CMA Standard</span>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Standardised Price List</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed mb-5">Official 2026 CMA standardised funeral pricing breakdown.</p>
+                        </div>
+                        <span class="w-full py-2.5 px-4 accent-bg text-white font-bold rounded-xl group-hover:bg-purple-700 transition-all shadow-sm flex items-center justify-center gap-2 text-xs">
+                            <i class="fas fa-download"></i> Download PDF
+                        </span>
+                    </a>
+
+                    <!-- Download 2: Additional Options Price List -->
+                    <a href="Additional Options Price List 2026 (1).pdf" download target="_blank" class="glass-card p-6 rounded-2xl flex flex-col justify-between border border-white/80 group no-underline">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-purple-100 group-hover:bg-purple-600 group-hover:text-white transition-colors flex items-center justify-center accent-text mb-4">
+                                <i class="fas fa-list-ul text-xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider accent-text block mb-1">2026 Guide</span>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Additional Options</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed mb-5">Full pricing for coffins, transport, and bespoke services.</p>
+                        </div>
+                        <span class="w-full py-2.5 px-4 accent-bg text-white font-bold rounded-xl group-hover:bg-purple-700 transition-all shadow-sm flex items-center justify-center gap-2 text-xs">
+                            <i class="fas fa-download"></i> Download PDF
+                        </span>
+                    </a>
+
+                    <!-- Download 3: Disclosure of Interests -->
+                    <a href="Disclosure of Interests 2025.pdf" download target="_blank" class="glass-card p-6 rounded-2xl flex flex-col justify-between border border-white/80 group no-underline">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-purple-100 group-hover:bg-purple-600 group-hover:text-white transition-colors flex items-center justify-center accent-text mb-4">
+                                <i class="fas fa-shield-alt text-xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider accent-text block mb-1">Transparency</span>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Disclosure of Interests</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed mb-5">Official ownership and financial interests declaration.</p>
+                        </div>
+                        <span class="w-full py-2.5 px-4 accent-bg text-white font-bold rounded-xl group-hover:bg-purple-700 transition-all shadow-sm flex items-center justify-center gap-2 text-xs">
+                            <i class="fas fa-download"></i> Download PDF
+                        </span>
+                    </a>
+
+                    <!-- Download 4: Terms of Business -->
+                    <a href="Terms of Business (1).pdf" download target="_blank" class="glass-card p-6 rounded-2xl flex flex-col justify-between border border-white/80 group no-underline">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-purple-100 group-hover:bg-purple-600 group-hover:text-white transition-colors flex items-center justify-center accent-text mb-4">
+                                <i class="fas fa-file-contract text-xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider accent-text block mb-1">Policies</span>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Terms of Business</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed mb-5">Payment terms, deposit details, and client policies.</p>
+                        </div>
+                        <span class="w-full py-2.5 px-4 accent-bg text-white font-bold rounded-xl group-hover:bg-purple-700 transition-all shadow-sm flex items-center justify-center gap-2 text-xs">
+                            <i class="fas fa-download"></i> Download PDF
+                        </span>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Helpful Assistance Callout -->
+            <div class="text-center p-6 sm:p-8 bg-purple-50/80 rounded-2xl border border-purple-100 shadow-sm mb-6">
+                <h3 class="text-xl sm:text-2xl font-bold text-slate-800 mb-2">Need help understanding funeral costs?</h3>
+                <p class="text-slate-600 text-sm mb-5 max-w-2xl mx-auto">
+                    We are always happy to walk through every option with no obligation and provide a clear, written estimate tailored to your wishes.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="tel:01263514814" class="px-6 py-3 accent-bg text-white font-bold rounded-full hover:bg-purple-700 transition-all shadow-md text-sm flex items-center gap-2">
+                        <i class="fas fa-phone-alt"></i> Call 01263 514814
+                    </a>
+                    <button type="button" onclick="closeCostGuideModal(); openContactModal();" class="px-6 py-3 glass-pill accent-text font-bold rounded-full hover:bg-purple-100/60 transition-all border border-purple-300 text-sm flex items-center gap-2 cursor-pointer">
+                        <i class="fas fa-envelope"></i> Request an Estimate
+                    </button>
+                </div>
+            </div>
+
+            <!-- Modal Footer Note -->
+            <div class="text-center pt-2 pb-2 text-slate-500 text-xs font-medium">
+                <p>Cromer and District Independent Funeral Services LTD &bull; Available 24 hours a day</p>
+            </div>
+
+        </div>
+    </div>
 
     <!-- Glassmorphic Pop-Up Modal: About Us -->
     <div id="about-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closeAboutModal()">
