@@ -118,7 +118,7 @@
         <header class="glass-panel border-b border-white/70 sticky top-0 z-40 shadow-sm">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
                 <div class="flex items-center gap-4">
-                    <img src="logo.png" alt="Logo" class="h-10 sm:h-12 w-auto object-contain">
+                    <img src="media/logo.png" alt="Logo" class="h-10 sm:h-12 w-auto object-contain">
                     <div>
                         <h2 class="text-lg sm:text-xl font-bold text-slate-800 serif">Price & Description Manager</h2>
                         <span class="text-xs text-emerald-600 font-semibold flex items-center gap-1.5">
@@ -419,7 +419,7 @@
                 card.innerHTML = `
                     <div>
                         <div class="flex items-start gap-4 mb-4">
-                            <img src="${item.image || 'logo.png'}" alt="${item.title}"
+                            <img src="${item.image || 'media/logo.png'}" alt="${item.title}"
                                  class="w-20 h-20 object-contain rounded-2xl bg-white/90 p-1.5 border border-purple-100 flex-shrink-0 shadow-sm">
                             <div class="flex-grow">
                                 <span class="text-[11px] font-bold uppercase tracking-wider text-purple-700 bg-purple-50 px-2 py-0.5 rounded-md border border-purple-100">${item.category}</span>
@@ -456,7 +456,7 @@
             document.getElementById('edit-id').value = item.id;
             document.getElementById('edit-category').textContent = item.category;
             document.getElementById('edit-title').textContent = item.title;
-            document.getElementById('edit-img').src = item.image || 'logo.png';
+            document.getElementById('edit-img').src = item.image || 'media/logo.png';
             document.getElementById('edit-price').value = item.price;
             document.getElementById('edit-desc').value = item.description;
 
