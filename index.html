@@ -3842,6 +3842,12 @@
 
             function syncFromStorage() {
                 try {
+                    var cmsVersion = '2026-12-17-v1';
+                    if (localStorage.getItem('cd_funeral_cms_version') !== cmsVersion) {
+                        localStorage.removeItem('cd_funeral_cms_data');
+                        localStorage.setItem('cd_funeral_cms_version', cmsVersion);
+                        return;
+                    }
                     var stored = localStorage.getItem('cd_funeral_cms_data');
                     if (stored) {
                         applyCmsData(JSON.parse(stored));
