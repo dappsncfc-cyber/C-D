@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /catalog.json
+Disallow: /cms_server.py
+
+Sitemap: https://www.cromeranddistrictfunerals.co.uk/sitemap.xml
