@@ -1653,18 +1653,101 @@
 
 
     <!-- Privacy Policy Modal -->
-    <div id="privacy-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closePrivacyModal()">
+    <div id="privacy-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="privacy-title" onclick="if(event.target === this) closePrivacyModal()">
         <div class="glass-modal relative w-full max-w-3xl max-h-[90dvh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
             <button type="button" onclick="closePrivacyModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
                 <i class="fas fa-times text-lg"></i>
             </button>
             <div class="max-w-2xl mx-auto text-left pt-2">
-                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-6">Privacy Policy</h2>
-                <div class="space-y-4 text-slate-700 leading-relaxed">
-                    <p>Cromer and District Independent Funeral Services LTD, 32 West Street, Cromer, Norfolk, NR27 9DS. Registration No. 08334736.</p>
-                    <p>When you contact us by phone, email or through this website, we use the details you give us only to respond to your enquiry and to provide the services you ask for.</p>
-                    <p>We do not sell your personal information. We share it only where needed to arrange the services you have requested, or where we are required to by law.</p>
-                    <p>To ask what information we hold about you, or to have it corrected or deleted, contact us on <a href="tel:01263514814" class="text-purple-700 font-bold hover:underline">01263 514814</a> or <a href="mailto:info@cromeranddistrictfunerals.co.uk" class="text-purple-700 font-bold hover:underline break-all">info@cromeranddistrictfunerals.co.uk</a>.</p>
+                <h2 id="privacy-title" class="text-3xl sm:text-4xl font-bold text-slate-900 mb-2">Privacy Policy</h2>
+                <p class="text-sm text-slate-500 mb-8">Last updated: 29 December 2026</p>
+                <div class="space-y-6 text-slate-700 leading-relaxed text-[15px] sm:text-base">
+                    <section>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Who we are</h3>
+                        <p>Cromer and District Independent Funeral Services LTD is the data controller responsible for your personal information. Our address is 32 West Street, Cromer, Norfolk, NR27 9DS. Company registration number 08334736.</p>
+                        <p class="mt-2">If you have any questions about this policy or how we use your information, contact us on <a href="tel:01263514814" class="text-purple-700 font-bold hover:underline">01263 514814</a> or <a href="mailto:info@cromeranddistrictfunerals.co.uk" class="text-purple-700 font-bold hover:underline break-all">info@cromeranddistrictfunerals.co.uk</a>.</p>
+                    </section>
+                    <section>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">What information we collect</h3>
+                        <p>Depending on how you deal with us, we may collect:</p>
+                        <ul class="list-disc pl-6 mt-2 space-y-1">
+                            <li>Your name, address, telephone number and email address;</li>
+                            <li>Details you give us in an enquiry, including through the contact form on this website, by phone, email or in person;</li>
+                            <li>Information needed to arrange a funeral or funeral plan, including details of the person who has died, next of kin and other family members, the service, burial or cremation wishes, and any religious or cultural requirements;</li>
+                            <li>Payment and invoicing details needed to take payment and keep our accounts;</li>
+                            <li>Correspondence and records of our conversations with you;</li>
+                            <li>Technical information your browser sends when you visit this website, such as your IP address and browser type, which our hosting and the third-party services described below may record in their server logs.</li>
+                        </ul>
+                        <p class="mt-2">Please note the contact form on this website does not send your details to a website database. It opens your own email application with your message addressed to us, and nothing is sent until you choose to send that email.</p>
+                    </section>
+                    <section>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">How and why we use your information</h3>
+                        <p>We use your information only where we have a lawful basis under UK data protection law (the UK GDPR and the Data Protection Act 2018):</p>
+                        <ul class="list-disc pl-6 mt-2 space-y-1">
+                            <li><strong>To respond to enquiries and provide our services</strong> — taking steps at your request before entering a contract, and performing our contract with you;</li>
+                            <li><strong>To arrange funerals</strong> — including liaising with crematoria, cemeteries, registrars, coroners, medical examiners, ministers and celebrants, florists and other suppliers involved in the arrangements you have asked for;</li>
+                            <li><strong>To take payment, keep accounts and meet legal obligations</strong> — including tax, accounting and regulatory requirements;</li>
+                            <li><strong>To run and protect our business and website</strong> — our legitimate interests, balanced against your rights;</li>
+                            <li><strong>Where you have given consent</strong> — for example, if you ask us to pass your details to a funeral plan provider or to publish a tribute or review.</li>
+                        </ul>
+                        <p class="mt-2">Arranging a funeral can involve sensitive information, such as religious beliefs or health-related circumstances. Where this relates to a living person, we only use it with explicit consent or where another condition in data protection law applies, and only so far as needed for the arrangements.</p>
+                        <p class="mt-2">We do not sell your personal information, and we do not use enquiry details for marketing.</p>
+                    </section>
+                    <section>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Who we share information with</h3>
+                        <p>We share personal information only where needed, including with:</p>
+                        <ul class="list-disc pl-6 mt-2 space-y-1">
+                            <li>Organisations involved in a funeral you have arranged with us, such as the crematorium or cemetery, registrar, coroner or medical examiner, minister or celebrant, and suppliers such as florists, memorial masons and printers;</li>
+                            <li>Golden Charter, if you ask us about or take out a funeral plan;</li>
+                            <li>MuchLoved, which provides the funeral notices and donations service linked from this website — donations and tributes made there are handled under MuchLoved&rsquo;s own privacy policy;</li>
+                            <li>Funeral Guide, which provides the reviews shown on this website;</li>
+                            <li>Our professional advisers, insurers, bank and payment providers, and IT and website hosting providers;</li>
+                            <li>Government bodies, regulators or law enforcement where we are required to by law.</li>
+                        </ul>
+                    </section>
+                    <section>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">This website, cookies and third-party services</h3>
+                        <p>This website does not use analytics or advertising cookies of its own. It stores a small amount of information in your browser&rsquo;s local storage so that catalogue prices and descriptions display correctly, and our staff login uses session storage; this is strictly necessary for the site to work and is not used to track you.</p>
+                        <p class="mt-2">Some parts of this website are provided by third parties, and loading them may allow those providers to collect technical information (such as your IP address) and to set their own cookies under their own privacy policies. These are: Google Maps (the map in Contact Us), MuchLoved (funeral notices and donations), Funeral Guide (reviews), and the content delivery and font services that deliver parts of the page. Links to Facebook and Instagram take you to those services, which have their own privacy policies.</p>
+                        <p class="mt-2">You can block or delete cookies and site data in your browser settings. Doing so should not stop you using the main parts of this website, although embedded services such as the map may not display.</p>
+                    </section>
+                    <section>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">International transfers</h3>
+                        <p>Some of the third-party services above, such as Google and Meta (Facebook and Instagram), may process information outside the UK. Where that happens, those providers are responsible for putting appropriate safeguards in place, such as the UK&rsquo;s International Data Transfer Agreement or the UK Extension to the EU&ndash;US Data Privacy Framework.</p>
+                    </section>
+                    <section>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">How long we keep information</h3>
+                        <p>We keep personal information only as long as needed for the purpose it was collected, including to meet legal and accounting requirements. In general:</p>
+                        <ul class="list-disc pl-6 mt-2 space-y-1">
+                            <li>Enquiries that do not lead to arrangements: up to 2 years;</li>
+                            <li>Funeral arrangement, payment and accounting records: up to 7 years after the service, to meet tax and legal requirements;</li>
+                            <li>Complaints and legal claims: for as long as needed to deal with the matter and any related limitation period.</li>
+                        </ul>
+                        <p class="mt-2">After these periods, information is securely deleted or destroyed.</p>
+                    </section>
+                    <section>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Your rights</h3>
+                        <p>Under UK data protection law you have the right to:</p>
+                        <ul class="list-disc pl-6 mt-2 space-y-1">
+                            <li>Ask for a copy of the personal information we hold about you;</li>
+                            <li>Ask us to correct inaccurate or incomplete information;</li>
+                            <li>Ask us to delete your information in certain circumstances;</li>
+                            <li>Ask us to restrict how we use your information, or object to our use of it, in certain circumstances;</li>
+                            <li>Ask for your information in a portable format where it was provided under consent or contract and processed automatically;</li>
+                            <li>Withdraw consent at any time where we rely on consent — this does not affect use before you withdrew it.</li>
+                        </ul>
+                        <p class="mt-2">To exercise any of these rights, contact us using the details above. We will respond within one month, and we may ask you to confirm your identity first. There is normally no charge.</p>
+                        <p class="mt-2">If you are unhappy with how we have handled your information, please tell us first so we can try to put it right. You also have the right to complain to the Information Commissioner&rsquo;s Office (ICO), the UK regulator for data protection, at <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener noreferrer" class="text-purple-700 font-bold hover:underline break-all">ico.org.uk/make-a-complaint</a> or on 0303 123 1113.</p>
+                    </section>
+                    <section>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Security and children</h3>
+                        <p>We take appropriate technical and organisational measures to keep personal information secure and to prevent unauthorised access, loss or misuse. No method of transmission over the internet is completely secure, so please take care with the details you send by email.</p>
+                        <p class="mt-2">Our services are aimed at adults. We do not knowingly collect personal information from children through this website.</p>
+                    </section>
+                    <section>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Changes to this policy</h3>
+                        <p>We may update this policy from time to time, for example if our services or the law change. The current version will always be available from the Privacy Policy link on this website, with the date it was last updated shown at the top.</p>
+                    </section>
                 </div>
             </div>
         </div>
@@ -2032,6 +2115,7 @@
                                 <label class="block text-sm font-semibold text-slate-700 mb-2 uppercase tracking-wider">Message</label>
                                 <textarea name="message" rows="5" required class="form-input" placeholder="How can we help you today?"></textarea>
                             </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">Submitting opens your email application addressed to us; nothing is sent until you send that email. We use your details only to respond to your enquiry. See our <button type="button" onclick="closeContactModal(); openPrivacyModal();" class="text-purple-700 font-bold hover:underline">Privacy Policy</button>.</p>
                             <button type="submit" id="submitBtn" class="w-full accent-bg text-white py-4 rounded-xl font-bold uppercase tracking-widest hover:bg-purple-700 transition-all shadow-lg text-lg">
                                 Submit Enquiry
                             </button>
