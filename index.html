@@ -390,6 +390,12 @@
         /* Font imports */
         @import url('https://fonts.googleapis.com/css2?family=Gilda+Display&family=Inter:wght@300;400;500;600;700&display=swap');
         
+        html, body {
+            overflow-x: clip;
+        }
+        img, video, iframe {
+            max-width: 100%;
+        }
         body {
             font-family: 'Inter', sans-serif;
             color: #2d3748;
@@ -726,8 +732,8 @@
             z-index: 10000;
             top: 0;
             left: 0;
-            width: 100vw;
-            height: 100vh;
+            width: 100%;
+            height: 100dvh;
             background-color: rgba(15, 23, 42, 0.75);
             backdrop-filter: blur(8px);
             -webkit-backdrop-filter: blur(8px);
@@ -1549,7 +1555,7 @@
                         </li>
                         <li class="flex gap-3">
                             <i class="fas fa-envelope mt-1 text-purple-400"></i>
-                            <a href="mailto:info@cromeranddistrictfunerals.co.uk" class="hover:text-white transition-colors whitespace-nowrap">info@cromeranddistrictfunerals.co.uk</a>
+                            <a href="mailto:info@cromeranddistrictfunerals.co.uk" class="hover:text-white transition-colors break-all">info@cromeranddistrictfunerals.co.uk</a>
                         </li>
                     </ul>
                 </div>
@@ -1618,7 +1624,7 @@
 
     <!-- Glassmorphic Pop-Up Modal: Cost Guide & CMA Pricing -->
     <div id="cost-guide-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closeCostGuideModal()">
-        <div class="glass-modal relative w-full max-w-6xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
+        <div class="glass-modal relative w-full max-w-6xl max-h-[90dvh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
 
             <!-- Close Button -->
             <button type="button" onclick="closeCostGuideModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
@@ -1672,7 +1678,7 @@
                             </div>
                             <div>
                                 <span class="text-xs font-bold uppercase tracking-wider accent-text">Part Two</span>
-                                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Disbursements</h2>
+                                <h2 class="text-xl sm:text-3xl font-bold text-slate-900">Disbursements</h2>
                             </div>
                         </div>
                         <p class="text-slate-600 text-sm leading-relaxed mb-6">
@@ -1858,7 +1864,7 @@
 
     <!-- Glassmorphic Pop-Up Modal: About Us -->
     <div id="about-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closeAboutModal()">
-        <div class="glass-modal relative w-full max-w-6xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
+        <div class="glass-modal relative w-full max-w-6xl max-h-[90dvh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
 
             <!-- Close Button -->
             <button type="button" onclick="closeAboutModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
@@ -1935,7 +1941,7 @@
 
     <!-- Glassmorphic Pop-Up Modal: Contact Us -->
     <div id="contact-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closeContactModal()">
-        <div class="glass-modal relative w-full max-w-7xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
+        <div class="glass-modal relative w-full max-w-7xl max-h-[90dvh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
 
             <!-- Close Button -->
             <button type="button" onclick="closeContactModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
@@ -2059,7 +2065,7 @@
 
     <!-- Glassmorphic Pop-Up Modal: Help & Support ("What to do when someone dies") -->
     <div id="help-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closeHelpModal()">
-        <div class="glass-modal relative w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
+        <div class="glass-modal relative w-full max-w-5xl max-h-[90dvh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
 
             <!-- Close Button -->
             <button type="button" onclick="closeHelpModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
@@ -2076,10 +2082,10 @@
             </div>
 
             <!-- Tab Navigation -->
-            <div class="flex border-b border-gray-200 mb-8 overflow-x-auto whitespace-nowrap justify-center">
-                <button onclick="showTab('tab1')" id="btn-tab1" class="px-6 py-3 text-sm md:text-base tab-active transition-colors duration-200 hover:text-purple-700">Initial Steps</button>
-                <button onclick="showTab('tab2')" id="btn-tab2" class="px-6 py-3 text-sm md:text-base text-slate-500 border-b-2 border-transparent transition-colors duration-200 hover:text-purple-700">Registering a Death</button>
-                <button onclick="showTab('tab3')" id="btn-tab3" class="px-6 py-3 text-sm md:text-base text-slate-500 border-b-2 border-transparent transition-colors duration-200 hover:text-purple-700">Arranging a Funeral</button>
+            <div class="grid grid-cols-3 border-b border-gray-200 mb-8">
+                <button onclick="showTab('tab1')" id="btn-tab1" class="px-1 sm:px-6 py-3 text-xs sm:text-sm md:text-base tab-active transition-colors duration-200 hover:text-purple-700">Initial Steps</button>
+                <button onclick="showTab('tab2')" id="btn-tab2" class="px-1 sm:px-6 py-3 text-xs sm:text-sm md:text-base text-slate-500 border-b-2 border-transparent transition-colors duration-200 hover:text-purple-700">Registering a Death</button>
+                <button onclick="showTab('tab3')" id="btn-tab3" class="px-1 sm:px-6 py-3 text-xs sm:text-sm md:text-base text-slate-500 border-b-2 border-transparent transition-colors duration-200 hover:text-purple-700">Arranging a Funeral</button>
             </div>
 
             <!-- Tab Content 1: Initial Steps -->
@@ -2450,11 +2456,11 @@
                 <h3 class="text-2xl font-bold text-slate-800 mb-3">Available 24/7/365</h3>
                 <p class="text-slate-600 mb-6">Our family is here for your family whenever you need us.</p>
                 <div class="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-12">
-                    <a href="tel:01263514814" class="text-purple-700 text-lg font-bold hover:underline flex items-center">
-                        <i class="fas fa-phone-alt mr-3"></i> 01263 514814
+                    <a href="tel:01263514814" class="text-purple-700 text-base sm:text-lg font-bold hover:underline flex items-center min-w-0">
+                        <i class="fas fa-phone-alt mr-3 shrink-0"></i> 01263 514814
                     </a>
-                    <a href="mailto:info@cromeranddistrictfunerals.co.uk" class="text-purple-700 text-lg font-bold hover:underline flex items-center">
-                        <i class="fas fa-envelope mr-3"></i> info@cromeranddistrictfunerals.co.uk
+                    <a href="mailto:info@cromeranddistrictfunerals.co.uk" class="text-purple-700 text-base sm:text-lg font-bold hover:underline flex items-center min-w-0 break-all">
+                        <i class="fas fa-envelope mr-3 shrink-0"></i> info@cromeranddistrictfunerals.co.uk
                     </a>
                 </div>
             </div>
@@ -2497,7 +2503,7 @@
 
     <!-- Glassmorphic Pop-Up Modal: Funeral Plans -->
     <div id="plans-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closePlansModal()">
-        <div class="glass-modal relative w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
+        <div class="glass-modal relative w-full max-w-4xl max-h-[90dvh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
 
             <!-- Close Button -->
             <button type="button" onclick="closePlansModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
@@ -2570,7 +2576,7 @@
 
     <!-- Glassmorphic Pop-Up Modal: Meet The Team -->
     <div id="team-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closeTeamModal()">
-        <div class="glass-modal relative w-full max-w-6xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
+        <div class="glass-modal relative w-full max-w-6xl max-h-[90dvh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
 
             <!-- Close Button -->
             <button type="button" onclick="closeTeamModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
@@ -2751,7 +2757,7 @@
 
     <!-- Glassmorphic Pop-Up Modal: Our Coffin Selection -->
     <div id="coffins-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closeCoffinsModal()">
-        <div class="glass-modal relative w-full max-w-7xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
+        <div class="glass-modal relative w-full max-w-7xl max-h-[90dvh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
 
             <!-- Close Button -->
             <button type="button" onclick="closeCoffinsModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
@@ -3141,7 +3147,7 @@
 
     <!-- Glassmorphic Pop-Up Modal: Funeral Packages & Costs -->
     <div id="packages-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closePackagesModal()">
-        <div class="glass-modal relative w-full max-w-7xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
+        <div class="glass-modal relative w-full max-w-7xl max-h-[90dvh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
 
             <!-- Close Button -->
             <button type="button" onclick="closePackagesModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
@@ -3292,7 +3298,7 @@
             <!-- Disbursement & Additional Fees -->
             <section class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10 text-left mb-8">
                 <div class="glass-panel rounded-3xl p-8 sm:p-10 border border-white/80 shadow-sm">
-                    <h2 class="text-3xl font-bold text-slate-900 mb-4">Disbursement Fees</h2>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4">Disbursement Fees</h2>
                     <div class="w-16 h-1 accent-bg mb-6 rounded-full"></div>
                     <div class="text-slate-700 space-y-4 text-sm leading-relaxed">
                         <p>Funerals will incur fees from third parties, these are included in the above plan prices:</p>
@@ -3332,7 +3338,7 @@
 
     <!-- Glassmorphic Pop-Up Modal: Caskets & Urns Selection -->
     <div id="caskets-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closeCasketsModal()">
-        <div class="glass-modal relative w-full max-w-7xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
+        <div class="glass-modal relative w-full max-w-7xl max-h-[90dvh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
 
             <!-- Close Button -->
             <button type="button" onclick="closeCasketsModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
@@ -3772,7 +3778,7 @@
 
     <!-- Glassmorphic Pop-Up Modal: Downloads & Forms -->
     <div id="downloads-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 md:p-8 overflow-y-auto" onclick="if(event.target === this) closeDownloadsModal()">
-        <div class="glass-modal relative w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
+        <div class="glass-modal relative w-full max-w-5xl max-h-[90dvh] overflow-y-auto rounded-3xl p-6 sm:p-10 text-slate-800 custom-scrollbar my-auto">
 
             <!-- Close Button -->
             <button type="button" onclick="closeDownloadsModal()" class="sticky top-0 float-right z-30 w-10 h-10 -mt-2 -mr-2 sm:-mt-4 sm:-mr-4 flex items-center justify-center bg-white/80 hover:bg-purple-600 hover:text-white text-slate-700 rounded-full transition-all border border-white/80 shadow-md focus:outline-none" aria-label="Close Modal">
